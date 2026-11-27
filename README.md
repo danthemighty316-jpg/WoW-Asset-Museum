@@ -12,6 +12,12 @@ This is an unofficial, fan-made preservation project designed to let fans apprec
 
 **Windows x64 · Offline · Bring your own original game data**
 
+## Join the WotW - Restoration community
+
+Follow progress on the faithful Unity Classic reconstruction, discuss Enhanced and Museum developments, share discoveries, and report issues in our Discord community:
+
+**[Join the WotW - Restoration Discord](https://discord.gg/tpPgNWeKYs)**
+
 ## 1. Preparing your original game files
 
 **IMPORTANT: The Museum requires the original, unmodified game resources from the 1998 Human and Martian discs.**
